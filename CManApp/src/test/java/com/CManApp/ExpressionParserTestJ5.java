@@ -1,4 +1,4 @@
-package com.CalApp.lib;
+package com.CManApp.lib;
 
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;

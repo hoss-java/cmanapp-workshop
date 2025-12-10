@@ -1,4 +1,4 @@
-package com.CalApp.lib;
+package com.CManApp.lib;
 
 import junit.framework.Test;
 import junit.framework.TestCase;

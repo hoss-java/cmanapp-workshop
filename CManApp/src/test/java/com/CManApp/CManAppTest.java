@@ -1,4 +1,4 @@
-package com.CalApp;
+package com.CManApp;
 
 import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.Test;
@@ -12,7 +12,7 @@ import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
 
-public class CalAppTest 
+public class CManAppTest 
 {
     /**
      * @class RecordingPrintStream
@@ -106,7 +106,7 @@ public class CalAppTest
         RecordingPrintStream testOut = new RecordingPrintStream();
 
         // Act
-        CalApp.expressionCalculator(testIn, testOut, new String[0]);
+        CManApp.expressionCalculator(testIn, testOut, new String[0]);
 
         // Assert - check important prompts and results were printed
         List<String> out = testOut.getLines();
@@ -149,7 +149,7 @@ public class CalAppTest
 
         try {
             // Run the CLI method under test
-            CalApp.expressionCalculator(System.in, System.out,new String[0]);
+            CManApp.expressionCalculator(System.in, System.out,new String[0]);
 
             // Read captured output
             String output = outContent.toString();
